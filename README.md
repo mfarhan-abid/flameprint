@@ -11,6 +11,8 @@ NASA Space Apps Challenge 2026 · _Flame in Freefall: SI-Powered Fire Safety Ins
 > Mars) and FLAMEPRINT answers on the first screen: which materials are high risk there, with an evidence grade from A to M
 > that says how much NASA PSI data stands behind that answer. Then it shows what NASA should test next.
 
+![FLAMEPRINT answer page](docs/screens/after/answer_1440x900.png)
+
 ---
 
 ## The problem
