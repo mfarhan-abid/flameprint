@@ -1,6 +1,8 @@
 # 🔥 FLAMEPRINT
 
 **Fire-safety insights from NASA microgravity combustion data, starting from the mission instead of the database.**
+**[Try the live demo](https://flameprint-app.vercel.app)**
+
 NASA Space Apps Challenge 2026 · _Flame in Freefall: SI-Powered Fire Safety Insights from Microgravity Combustion Data_
 
 > 📦 Clean snapshot of the FLAMEPRINT team project, built for **NASA Space Apps Challenge 2026** (Karachi). Original development repo: [Hamza-04-mav/FLAMEPRINT](https://github.com/Hamza-04-mav/FLAMEPRINT). A plain-English overview is in [`docs/FLAMEPRINT - Plain-English Project Guide.pdf`](docs/FLAMEPRINT%20-%20Plain-English%20Project%20Guide.pdf).
